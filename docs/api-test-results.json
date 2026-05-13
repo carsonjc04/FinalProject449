@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-05-13T03:35:34Z",
+  "checks": [
+    {
+      "name": "Register",
+      "status": 201,
+      "screenshot": "docs/screenshots/01-register.png"
+    },
+    {
+      "name": "Login",
+      "status": 200,
+      "screenshot": "docs/screenshots/02-login.png"
+    },
+    {
+      "name": "Create Workout",
+      "status": 201,
+      "screenshot": "docs/screenshots/03-create-workout.png"
+    },
+    {
+      "name": "Read All Workouts",
+      "status": 200,
+      "screenshot": "docs/screenshots/04-read-all-workouts.png"
+    },
+    {
+      "name": "Read One Workout",
+      "status": 200,
+      "screenshot": "docs/screenshots/05-read-one-workout.png"
+    },
+    {
+      "name": "Update Workout",
+      "status": 200,
+      "screenshot": "docs/screenshots/06-update-workout.png"
+    },
+    {
+      "name": "Delete Workout",
+      "status": 200,
+      "screenshot": "docs/screenshots/07-delete-workout.png"
+    }
+  ]
+}

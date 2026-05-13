@@ -1,0 +1,8 @@
+target
+.git
+.idea
+.vscode
+.DS_Store
+*.iml
+.env
+CPSC449_FinalProject_Requirements.pdf
