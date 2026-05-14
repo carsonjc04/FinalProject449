@@ -12,7 +12,11 @@ This project implements a backend-only workout tracking API for CPSC 449. It inc
 
 ## Demo Video
 
-Unlisted YouTube URL: `TODO: Add the 5-10 minute voice-over demo video URL here before submission.`
+(https://youtu.be/u2xycg7NZDw)
+
+
+
+
 
 ## Prerequisites
 
@@ -220,40 +224,31 @@ The following screenshots were generated from live requests against the Dockeriz
 
 ### Register
 
-![Register request and response](docs/screenshots/01-register.png)
+<img width="1011" height="708" alt="Screenshot 2026-05-13 at 6 50 49 pm" src="https://github.com/user-attachments/assets/6238d867-2b70-4657-bcf1-74720edb65a3" />
 
 ### Login
 
-![Login request and response](docs/screenshots/02-login.png)
+<img width="625" height="662" alt="Screenshot 2026-05-13 at 6 52 41 pm" src="https://github.com/user-attachments/assets/16ab4dbc-5b0b-4e3c-bd36-83cac8493058" />
 
 ### Create Workout
 
-![Create workout request and response](docs/screenshots/03-create-workout.png)
+<img width="629" height="727" alt="Screenshot 2026-05-13 at 6 53 04 pm" src="https://github.com/user-attachments/assets/3e6e9d39-0b9c-4341-b404-e6e5e2bb19b5" />
+
+
 
 ### Read All Workouts
 
-![Read all workouts request and response](docs/screenshots/04-read-all-workouts.png)
-
-### Read One Workout
-
-![Read one workout request and response](docs/screenshots/05-read-one-workout.png)
+<img width="638" height="701" alt="Screenshot 2026-05-13 at 6 53 27 pm" src="https://github.com/user-attachments/assets/749186bb-d983-478f-9d5a-b240a559ddef" />
 
 ### Update Workout
 
-![Update workout request and response](docs/screenshots/06-update-workout.png)
+<img width="641" height="707" alt="Screenshot 2026-05-13 at 6 53 50 pm" src="https://github.com/user-attachments/assets/8c8b7c37-946b-4445-af6c-4953998503a7" />
+
+
 
 ### Delete Workout
 
-![Delete workout request and response](docs/screenshots/07-delete-workout.png)
+<img width="630" height="703" alt="Screenshot 2026-05-13 at 6 54 21 pm" src="https://github.com/user-attachments/assets/16066c14-1b48-474d-a4b8-0870c24052f5" />
 
-## Error Response Format
 
-Errors return clean JSON instead of raw Spring stack traces:
 
-```json
-{
-  "status": 404,
-  "message": "Workout with id 99 not found",
-  "timestamp": "2026-05-12T10:30:00Z"
-}
-```
